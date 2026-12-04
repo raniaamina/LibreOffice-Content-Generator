@@ -43,7 +43,7 @@ The latest update allow you to do more;
 
 ## Need Help to Improve 
 - [x] Add loading dialog or progressbar while macro waiting respons
-- [ ] Convert this script as extension(?)
+- [ ] Convert this script as extension(?) >> will do on different project
 
 ## Known Issues
 ### Windows
